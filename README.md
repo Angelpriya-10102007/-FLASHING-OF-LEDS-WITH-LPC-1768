@@ -42,6 +42,7 @@ Command: fromelf --bin projectname.axf --output filename.bin
    Delay.h, stdutils.h, gpioi.h
 
 
+
 # PIN DIAGRAM :
  <img width="1037" height="665" alt="image" src="https://github.com/user-attachments/assets/260f4bbf-0ddc-4ed4-b628-af1e5e51b1e4" />
 
