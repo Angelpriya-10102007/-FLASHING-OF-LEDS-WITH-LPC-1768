@@ -79,7 +79,8 @@ Command: fromelf --bin projectname.axf --output filename.bin
 # Output:
 <img width="551" height="572" alt="image" src="https://github.com/user-attachments/assets/a712aeba-11b0-4005-ab32-4a9cd8b48f5f" />
 
-
+# RESULT:
+The experiment on toggling an LED with the ARM LPC1768 microcontroller was successfully performed. The LED flashed ON and OFF at regular intervals as programmed, confirming correct interfacing and functioning of the GPIO operations. The code compiled without errors, and all hardware connections were verified to work as expected. The experiment demonstrated the basic use of GPIO for output and timing control using software delays.
 
 
 
